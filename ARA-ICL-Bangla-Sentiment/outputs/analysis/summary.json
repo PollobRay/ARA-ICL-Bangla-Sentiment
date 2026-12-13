@@ -1,0 +1,133 @@
+{
+  "max_abs_macroF1_change": 0.035436211217699465,
+  "orig_weighted_recall_equals_parsed_only_accuracy": false,
+  "near_dup": {
+    "exact_after_normalisation": 143,
+    "char_ge_0.80": 191,
+    "char_ge_0.90": 74,
+    "minilm_ge_0.95": 1153,
+    "minilm_ge_0.98": 524,
+    "minilm_nn_cos_median": 0.9541490077972412,
+    "char_nn_cos_median": 0.45943590493853487,
+    "flag_strict": 184,
+    "flag_lenient": 387,
+    "primary_flagged": 259,
+    "primary_flagged_pct": 12.102803738317757,
+    "clean_test_size": 1881,
+    "clean_test_neg": 563,
+    "clean_test_pos": 1318,
+    "label_agreement_with_nearest_train(char)": 0.9691119691119691,
+    "fig2_example_test0_char_max": 0.5845834234263776,
+    "fig2_example_test0_minilm_max": 0.9613807797431946
+  },
+  "pct_queries_with_near_dup_demo_in_top4": {
+    "BM25": 8.644859813084112,
+    "MiniLM": 6.775700934579438,
+    "BanglaBERT": 5.5607476635514015,
+    "Hybrid": 9.439252336448597
+  },
+  "confidence_formula_max_abs_error": 0.0,
+  "k_rule": {
+    "k=8 conf range": [
+      0.21615418953904286,
+      0.5498022598898011
+    ],
+    "k=6 conf range": [
+      0.5506225371765889,
+      0.6703988278110257
+    ],
+    "n_k8": 2074,
+    "n_k6": 66,
+    "conf_quantiles": {
+      "0": 0.21615418953904286,
+      "0.1": 0.22656592810282938,
+      "0.25": 0.22947914728989552,
+      "0.5": 0.23267010810216765,
+      "0.75": 0.3311593903788049,
+      "0.9": 0.43905620364315384,
+      "0.99": 0.6415460269144704,
+      "1": 0.6703988278110257
+    }
+  },
+  "ARA_demos_are_hybrid_prefix": true,
+  "ARA_vs_Hybrid_k4": {
+    "Qwen2.5-7B": {
+      "ARA only": 32,
+      "Hybrid only": 79,
+      "p": 9.451045782408048e-06
+    },
+    "Gemma-2-2B": {
+      "ARA only": 49,
+      "Hybrid only": 41,
+      "p": 0.46079247271897156
+    },
+    "Llama-3.2-3B": {
+      "ARA only": 148,
+      "Hybrid only": 141,
+      "p": 0.7241997172686476
+    }
+  },
+  "prompt_builder_matches_stored_prompts(of 50)": 50,
+  "adaptive_k_reproduced": true,
+  "cost_ms_per_query_cpu": {
+    "bm25_scoring": 5.817874135000238,
+    "dense_search_minilm+banglabert": 0.10815446869167308,
+    "hybrid_fusion": 0.03516037803751927,
+    "confidence+k_selection": 0.0056852495328933396
+  },
+  "polarity_lexicon": {
+    "size": 607,
+    "pos": 218,
+    "neg": 389,
+    "top_pos": [
+      "অনেক",
+      "সুন্দর",
+      "অসাধারণ",
+      "ভালো",
+      "খুব",
+      "ধন্যবাদ",
+      "সেরা",
+      "লাগলো",
+      "ভাই",
+      "লাগছে",
+      "একটি",
+      "ভাল",
+      "নিশো",
+      "সত্যি",
+      "অসাধারন"
+    ],
+    "top_neg": [
+      "না",
+      "ফালতু",
+      "নাই",
+      "বাজে",
+      "কি",
+      "নষ্ট",
+      "কোন",
+      "খারাপ",
+      "এটা",
+      "বালের",
+      "এসব",
+      "করা",
+      "এখন",
+      "এইসব",
+      "নাকি"
+    ]
+  },
+  "queries_with_polarity_term_pct": 98.92523364485982,
+  "supervised_fit_seconds": {
+    "TF-IDF + Logistic Regression": 4.750910542999918,
+    "TF-IDF + Linear SVM": 0.5060887099998581
+  },
+  "QwenBM25_vs_best_supervised": {
+    "best_supervised": "TF-IDF + Logistic Regression (C=10)",
+    "Qwen only": 59,
+    "Sup only": 134,
+    "p": 6.920948995468265e-08
+  },
+  "GemmaARA_vs_best_supervised": {
+    "Gemma only": 55,
+    "Sup only": 208,
+    "p": 4.109167963822363e-22
+  }
+}

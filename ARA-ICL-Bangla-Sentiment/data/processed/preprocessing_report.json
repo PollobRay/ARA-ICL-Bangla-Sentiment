@@ -1,0 +1,15 @@
+{
+    "original_dataset_size": 11807,
+    "positive_samples": 8500,
+    "negative_samples": 3307,
+    "dataset_after_cleaning": 10700,
+    "duplicates_removed": 1107,
+    "train_size": 8560,
+    "test_size": 2140,
+    "train_positive": 6118,
+    "train_negative": 2442,
+    "test_positive": 1529,
+    "test_negative": 611,
+    "random_seed": 42,
+    "split_ratio": "80/20"
+}

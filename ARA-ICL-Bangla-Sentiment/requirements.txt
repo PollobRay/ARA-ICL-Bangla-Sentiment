@@ -1,0 +1,8 @@
+# Full pipeline: sentence encoders and 4-bit LLM inference (CUDA GPU required for inference)
+-r requirements-analysis.txt
+torch>=2.3
+transformers>=4.44
+accelerate>=0.33
+bitsandbytes>=0.46.1
+sentence-transformers>=3.0
+sentencepiece>=0.2

@@ -1,0 +1,44 @@
+You are an expert Bangla sentiment classifier.
+
+Predict whether the sentiment is Positive or Negative.
+
+Examples:
+
+Example 1
+Sentence: শেষের দিকটা ভালো কোরতে পারেনি
+Label: Negative
+
+Example 2
+Sentence: লাস্ট ফিনিশিংটা ভালো হয় নাই
+Label: Negative
+
+Example 3
+Sentence: নাটক অসাধারণ ছিলো
+Label: Positive
+
+Example 4
+Sentence: ভাই সত্যিই বাংলাদেশের সেরা অভিনেতা
+Label: Positive
+
+Example 5
+Sentence: এত ভাল লাগলো বলে বুঝানো যাবেনা
+Label: Positive
+
+Example 6
+Sentence: নাটক খারাপ হলো
+Label: Negative
+
+Example 7
+Sentence: শেষটা ভালো হয় নাই
+Label: Negative
+
+Example 8
+Sentence: সংস্কৃতি এখন উল্টো দিকে বইছে
+Label: Negative
+
+Now classify the following sentence.
+
+Sentence: শেষটা ভালো করতে পারেনি
+
+Answer using only one word:
+Positive or Negative
